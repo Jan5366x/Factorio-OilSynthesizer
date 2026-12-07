@@ -1,4 +1,11 @@
 ---------------------------------------------------------------------------------------------------
+Version: 2.1.0
+Date: 2026-12-07
+  Features:
+    - Krastorio 2 compatibility: Iron Oxide is smelted from Krastorio 2's Enriched Iron instead of Iron Powder, and Advanced Iron Processing requires Enriched Ores.
+  Changes:
+    - Recipes use the Factorio 2.1 "categories" list instead of "category".
+---------------------------------------------------------------------------------------------------
 Version: 2.0.0
 Date: 2026-12-07
   Changes:

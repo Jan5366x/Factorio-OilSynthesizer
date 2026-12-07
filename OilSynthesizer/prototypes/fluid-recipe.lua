@@ -2,7 +2,7 @@ data:extend({
   {
     type = "recipe",
     name = "synthetic_oil",
-    category = "chemistry",
+    categories = {"chemistry"},
     subgroup = "fluid-recipes",
     energy_required = 5,
     enabled = false,
@@ -20,7 +20,7 @@ data:extend({
   {
     type = "recipe",
     name = "synthetic_oil_cracking",
-    category = "chemistry",
+    categories = {"chemistry"},
     subgroup = "fluid-recipes",
     energy_required = 5,
     enabled = false,

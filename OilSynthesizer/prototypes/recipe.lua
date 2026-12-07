@@ -1,3 +1,6 @@
+-- With Krastorio 2, its enriched iron replaces iron powder (see furnace-recipe.lua).
+if mods["Krastorio2"] then return end
+
 data:extend({
   {
     type = "recipe",

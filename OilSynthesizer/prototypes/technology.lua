@@ -58,3 +58,9 @@ data:extend({
       }
   }
 })
+-- With Krastorio 2, iron oxide is made from enriched iron instead of iron powder.
+if mods["Krastorio2"] then
+  local tech = data.raw.technology["advanced_iron_processing"]
+  tech.effects = {{type = "unlock-recipe", recipe = "iron_oxide"}}
+  table.insert(tech.prerequisites, "kr-enriched-ores")
+end
