@@ -1,15 +1,16 @@
-data:extend(
-{
+data:extend({
   {
     type = "recipe",
     name = "iron_powder",
-	enabled = false,
+    enabled = false,
     ingredients =
     {
-      {"coal", 1},
-      {"iron-ore", 1}
+      {type = "item", name = "coal", amount = 1},
+      {type = "item", name = "iron-ore", amount = 1}
     },
-    result = "iron_powder"
+    results =
+    {
+      {type = "item", name = "iron_powder", amount = 1}
+    }
   }
-}
-)
+})

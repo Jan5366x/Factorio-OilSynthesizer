@@ -3,7 +3,7 @@ data:extend({
       type = "technology",
       name = "advanced_iron_processing",
       icon = "__OilSynthesizer__/graphics/advanced_iron_processing_tech.png",
-	  icon_size = 128,
+      icon_size = 128,
       effects =
       {
         {
@@ -21,9 +21,9 @@ data:extend({
         count = 150,
         ingredients =
         {
-          {"science-pack-1", 2},
-          {"science-pack-2", 1},
-          {"science-pack-3", 1}
+          {"automation-science-pack", 2},
+          {"logistic-science-pack", 1},
+          {"chemical-science-pack", 1}
         },
         time = 60
       }
@@ -32,7 +32,7 @@ data:extend({
       type = "technology",
       name = "synthetic_oil_processing",
       icon = "__OilSynthesizer__/graphics/synthetic_oil_processing_tech.png",
-	  icon_size = 128,
+      icon_size = 128,
       effects =
       {
         {
@@ -50,9 +50,9 @@ data:extend({
         count = 200,
         ingredients =
         {
-          {"science-pack-1", 2},
-          {"science-pack-2", 1},
-          {"science-pack-3", 1}
+          {"automation-science-pack", 2},
+          {"logistic-science-pack", 1},
+          {"chemical-science-pack", 1}
         },
         time = 60
       }

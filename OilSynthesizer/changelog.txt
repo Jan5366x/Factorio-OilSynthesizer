@@ -1,0 +1,9 @@
+---------------------------------------------------------------------------------------------------
+Version: 2.0.0
+Date: 2026-12-07
+  Changes:
+    - Migrated to Factorio 2.1.
+    - Recipes use the new ingredients/results format.
+    - Technologies use the renamed science packs.
+    - Removed obsolete prototype properties (item flags, fluid pressure/flow ratios).
+    - Added explicit icon sizes for 32px icons.

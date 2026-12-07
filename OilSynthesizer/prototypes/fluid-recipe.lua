@@ -1,41 +1,39 @@
-
-
-data:extend(
-{
+data:extend({
   {
     type = "recipe",
     name = "synthetic_oil",
     category = "chemistry",
+    subgroup = "fluid-recipes",
     energy_required = 5,
     enabled = false,
     ingredients =
     {
-      {type="item", name="iron_oxide", amount=1},
-      {type="item", name="coal", amount=8},
-      {type="fluid", name="water", amount=5}
+      {type = "item", name = "iron_oxide", amount = 1},
+      {type = "item", name = "coal", amount = 8},
+      {type = "fluid", name = "water", amount = 5}
     },
-    results=
+    results =
     {
-      {type="fluid", name="synthetic_oil", amount=2}
-    },
-    subgroup = "fluid-recipes"
+      {type = "fluid", name = "synthetic_oil", amount = 2}
+    }
   },
   {
     type = "recipe",
     name = "synthetic_oil_cracking",
     category = "chemistry",
+    subgroup = "fluid-recipes",
     energy_required = 5,
     enabled = false,
-	icon = "__OilSynthesizer__/graphics/synthetic_oil_cracking.png",
+    icon = "__OilSynthesizer__/graphics/synthetic_oil_cracking.png",
+    icon_size = 32,
     ingredients =
     {
-	  {type="fluid", name="synthetic_oil", amount=3},
-	  {type="fluid", name="water", amount=5}
+      {type = "fluid", name = "synthetic_oil", amount = 3},
+      {type = "fluid", name = "water", amount = 5}
     },
-    results=
+    results =
     {
-      {type="fluid", name="crude-oil", amount=3}
-    },
-    subgroup = "fluid-recipes"
+      {type = "fluid", name = "crude-oil", amount = 3}
+    }
   }
 })

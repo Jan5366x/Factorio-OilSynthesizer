@@ -1,10 +1,11 @@
 {
   "name": "OilSynthesizer",
-  "version": "1.0.5",
-  "factorio_version": "0.14",
+  "version": "2.0.0",
+  "factorio_version": "2.1",
   "title": "Oil Synthesizer",
   "author": "Jan Schwien",
   "contact": "-",
   "homepage": "-",
-  "description": "This mod adds Advanced Iron Processing and Synthetic Oil Processing to the game which will alow to produce Crude Oil over an Synthetic Oil production chain."
+  "description": "This mod adds Advanced Iron Processing and Synthetic Oil Processing to the game which will allow to produce Crude Oil over a Synthetic Oil production chain.",
+  "dependencies": ["base >= 2.1"]
 }
